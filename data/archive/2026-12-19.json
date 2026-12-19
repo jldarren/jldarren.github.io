@@ -1,8 +1,745 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T04:28:01Z",
- "count": 173,
+ "generated_at": "2026-12-19T16:42:50Z",
+ "count": 289,
  "items": [
+  {
+   "id": "7f50b9c870d90f7a",
+   "title": "湘财祈年：白糖收盘评论20080612",
+   "url": "http://finance.sina.com.cn/money/future/20080612/16444975129.shtml",
+   "source": "新浪财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T16:42:50Z",
+   "summary": "湘财祈年：白糖收盘评论20080612",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "89a4c75425a0ccb3",
+   "title": "专家：应积极支持本土私募股权基金走出国门",
+   "url": "http://finance.sina.com.cn/review/20080612/16444975128.shtml",
+   "source": "新浪财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T16:42:50Z",
+   "summary": "专家：应积极支持本土私募股权基金走出国门",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "a80e1903847ed64f",
+   "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+   "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+   "source": "美团技术团队",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T16:42:50Z",
+   "summary": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "f1ea6968e1447ee6",
+   "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+   "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+   "source": "美团技术团队",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T16:42:50Z",
+   "summary": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "2bd5b4cd40544cff",
+   "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
+   "url": "https://www.ithome.com/1/044/633.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T16:05:13Z",
+   "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘密。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "3ba959aa41301526",
+   "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+   "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:54:45Z",
+   "summary": "点击查看原文>",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "cca2f26da5c2efa5",
+   "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+   "url": "https://www.ithome.com/1/044/632.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:40:38Z",
+   "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。 这位网友 一共拿 6 个汽车故障案例考了考 Astra，结果 5 个一次答对 ，唯一没答对的那个，正确答案也出现在了第二候选项里。 笑死，硅谷的 AI 人才争夺战，怎么还打到汽修城去了？？？随着越来越多网友加入测试， 玩",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "a3b257ed2db4c4db",
+   "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+   "url": "https://www.ithome.com/1/044/631.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:33:38Z",
+   "summary": "IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方未授权访问，最多约 224 万条 注册信息存在外泄可能。 IT之家从公告获悉，可能涉及的注册信息涵盖 2003 年 7 月 24 日至 2026 年 12 月 16 日 的客户记录，包括姓名、出生日期、电话号码、地址、电子邮箱、购买记录（商品 ID、金额、日期）及登录 ID，密码不在外泄范围；注册件数最多约 224 万件。 同期配送信息涉及姓名、电话号码、地址，最多约 600 万件。官方说明，600 万件为配送单等交易累计处理件数，与注册信息涉及对象可",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "b58570fc9c2e6e3f",
+   "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+   "url": "https://www.ithome.com/1/044/630.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:31:54Z",
+   "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交」第二节「档案」并解锁【破幕】功能。 官方同时披露，「限时剧目」与「限时独白」在特定情况下下一轮限定保底计数会分别变为 90 次与 70 次的问题已修复，修复后按公示规则恢复，不涉及原有保底继承规则调整。针对该问题额外补偿「审视弹」「解谜弹」「演绎弹」各 10 个。 官方借此机会补充说明 5 星角色",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "1a42bb5a1bec0bf1",
+   "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T15:30:01Z",
+   "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "5a7f8ee662655a8e",
+   "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+   "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:25:50Z",
+   "summary": "点击查看原文>",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "7ec75cc0da78cf74",
+   "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+   "url": "https://www.ithome.com/1/044/629.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:19:39Z",
+   "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。 今年 5 月，特斯拉确认将在 2026 年第二季度结束 Model S 与 Model X 生产，这 2 款自 2012 年以来的旗舰车型正式退场。 上市十余载后，这两款初代旗舰轿车与 SUV 平台正式走到了生命周期的终点。全新 Model S 与 Model X 已停止生产，定制订单也在 4 月初悄然关停。 Model S 于 20",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "665bc4debf4c8dbd",
+   "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
+   "url": "https://www.ithome.com/1/044/628.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:19:12Z",
+   "summary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东 神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX RTX 5070Ti 16G 1TB 180HZ) 10999 元 直达链接 英特尔酷睿 i7-13650HX 处理器采用 intel 7 制程，为 14 核心 20 线程设计（6 个性能核 + 8 个能效核），最大睿频频率 4.9GHz，配备 24MB L3 高速缓存，性能释放约 120W。 该机配备 NVIDIA ",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "2ef9210f17f4977f",
+   "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+   "url": "https://m.slashdot.org/story/459730",
+   "source": "Hacker News",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:15:45Z",
+   "summary": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 25 # Comments: 10",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "e06d924f711c18d3",
+   "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
+   "url": "https://www.ithome.com/1/044/627.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:10:11Z",
+   "summary": "IT之家 12 月 19 日消息，NEXON 于 12 月 18 日发布了《洛奇英雄传：反抗命运》公测预告片，宣布游戏将于 2027 年 1 月 7 日 11:00 开启公测，持续至 1 月 14 日 16:59，面向 PC 和 PS5 玩家开放，并支持跨平台联机。 此次公开的预告片以游戏战斗场面为主，再次展示了即将开启的测试安排。此前，NEXON 已在 12 月 11 日举行的 The Game Awards 2026 颁奖典礼上公开该作预告片，并在片尾宣布后续将举行测试。 IT之家注：《洛奇英雄传：反抗命运》是 NEXON 基于《洛奇英雄传》开发的全新动作角色扮演游戏，背景设定在一个受凯尔",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "7dc149b4a8d3063a",
+   "title": "How Struggling Cities Become Investable Again",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T15:04:35Z",
+   "summary": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The George Kaiser Family Foundation, local government and private businesses have invested in everything from early childhood ",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "4a4dd68d7cbf5e79",
+   "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+   "url": "https://www.ithome.com/1/044/618.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:01:08Z",
+   "summary": "IT之家 12 月 19 日消息，中国科学院近代物理研究所今日宣布，近日，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）建设迎来里程碑节点， 超导直线加速器顺利实现全线真空贯通 。 IT之家获悉，本次全线真空贯通， 标志着世界上最大规模的强流质子超导直线加速器建成 ，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是我国在大型超导加速器研制领域自主创新的又一标志性成果。 延伸阅读 加速器驱动嬗变研究装置（CiADS）采用“超导直线加速器＋高功率散裂靶＋次临界反应堆”的技术路线。其原理是用加速器产生的高能质子束轰击铅铋散裂靶，产生外源中子",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "b2539541754a17a9",
+   "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T15:00:00Z",
+   "summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "55036d1e032c3743",
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "source": "The Verge",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:00:00Z",
+   "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "62ac0a4ffafce5f9",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T15:00:00Z",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "cebcd543758a1dcd",
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:59:19Z",
+   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "aef508f58ac5d0df",
+   "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
+   "url": "https://www.ithome.com/1/044/617.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:59:07Z",
+   "summary": "IT之家 12 月 19 日消息，2026 鸿蒙游戏行业论坛 12 月 17 日在上海举行，由华为游戏中心主办。 据华为披露，截至 2026 年 11 月底，搭载 HarmonyOS 5 及以上的终端设备数已突破 1 亿。鸿蒙平台适配游戏突破 36000 款，超过 1000 家游戏厂商参与生态共建。 同时，鸿蒙玩家渗透率已超过 50%，鸿蒙游戏 ARPU（IT之家注：每用户平均收入）提升超 90%，付费率提升超 35%。 在上一届产业年会期间，《原神》《三角洲行动》《金铲铲之战》等热门游戏已完成鸿蒙版布局。华为称，九成头部新游已实现同步首发，玩家可在开服首日与好友进入游戏。 据介绍，鸿蒙系统提",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "771926697b863c42",
+   "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:56:56Z",
+   "summary": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "3aff0f2d3cb7bde2",
+   "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+   "url": "https://www.ithome.com/1/044/616.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:50:23Z",
+   "summary": "IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。 据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（dependent type）语言，定位于高性能系统编程与形式化验证，主要面向未来由大语言模型（LLM）大量生成代码的开发场景。 Anthropic 从一开始就假定编写代码和完成证明的主要工作由 AI 模型承担，Rattle 的设计目标是让 AI 模型写出的代码可以通过证明得到检验，可证明程序的正确性",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "c974f35c0a1c8c7c",
+   "title": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出",
+   "url": "https://www.ithome.com/1/044/615.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:39:27Z",
+   "summary": "IT之家 12 月 19 日消息，2026 全球总决赛 LPL 纪录片《风起今朝》今日 19:00 在B站上线播出， 该片记录了 LPL 赛区队伍在 2026 英雄联盟全球总决赛 中的征程，展现四支队伍一路的辗转起伏与团结突围。 IT之家注意到，《英雄联盟》2026 全球总决赛（S16）冠亚军决赛于 11 月 15 日落幕，来自中国 LPL 赛区的 BLG 战队以 3:1 的比分力克韩国 LCK 赛区的 GEN 战队， 连斩 4 支韩国队 ，勇夺《英雄联盟》S16 冠军。 BLG 战队今年再进 S 赛气势如虹，连斩 HLE、DK、T1、GEN 四支 LCK 赛区战队。先是在半决赛战胜 Fake",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "ae8c3c6e47f677a7",
+   "title": "先马推出平头哥 M2 MAX 海景房机箱：270° 无立柱设计，189 元",
+   "url": "https://www.ithome.com/1/044/614.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:37:05Z",
+   "summary": "IT之家 12 月 19 日消息，先马平头哥 M2 MAX 海景版白色机箱已于京东开售，定价为 189 元。 这款机箱采用紧凑横向收窄设计，机身尺寸为 436×210×480mm，兼容立式 ATX、MATX、ITX 多种规格主板。机箱采用无立柱全景设计，实现 270° 超宽幅视野，正面与侧面玻璃形成零遮挡海景效果，能够完整展示内部 ARGB 灯效与装机作品。 散热配置方面，机箱共设置 9 个风扇位：顶板支持 3×120mm 或 2×140mm 风扇，可兼容 240/280/360mm 水冷；后板支持 1×120mm 风扇与 120mm 水冷；主机板配备 3×120mm 风扇位，电源仓区域设置 ",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "1d0901d400329803",
+   "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
+   "url": "https://www.ithome.com/1/044/613.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:35:44Z",
+   "summary": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行， IT之家荣获 2026 年度「最佳体验打磨奖」 ！ IT之家 App 开发者 王志（大魔导） 登上领奖台，看看这帅气的面庞，用心做好产品的都是大帅哥。[可爱滑稽] 本次获奖，是华为鸿蒙对IT之家在鸿蒙应用体验优化、细节打磨及产品品质提升等方面付出的充分肯定。 早在 2021 年的华为鸿蒙 2.0 时代，IT之家就率先踏入了鸿蒙开发者行列。 大魔导于 2021 年 6 月 1 日创建了 ithome_hos 文件夹 。历经 20 多天开发、16 天审",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "f67a0007a1da26e1",
+   "title": "解读中央经济工作会议：进出口增长如何延续？",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:33:47Z",
+   "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "aadeb072d3e4d525",
+   "title": "2026 年电竞赛事奖金榜公布：《CS2》第一、《王者荣耀》第二、《英雄联盟》PC 第三",
+   "url": "https://www.ithome.com/1/044/612.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:33:33Z",
+   "summary": "IT之家 12 月 19 日消息，据电竞数据统计机构 Esports Charts 公布的数据，2026 年《反恐精英 2》以 3,380.942 万美元 （IT之家注：现汇率约合 2.27 亿元人民币） 的赛事总奖金，位居全球电竞项目榜首。 在 PC 电竞项目中，《DOTA2》以 1,700.6221 万美元 （现汇率约合 1.14 亿元人民币） 排名第二，《英雄联盟》以 1,275.8455 万美元 （现汇率约合 8,561.3 万元人民币） 排名第三。 随后是《无畏契约》和《堡垒之夜》，赛事总奖金分别为 971.1147 万美元 （现汇率约合 6,516.5 万元人民币） 和 930.1",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "7b0a5bf4cf0c904d",
+   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+   "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:30:01Z",
+   "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "3e92c6f40e11b5db",
+   "title": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+   "url": "https://www.ithome.com/1/044/611.htm",
+   "source": "IT之家",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:25:15Z",
+   "summary": "IT之家 12 月 19 日消息，12 月 18 日，2027 年全国能源工作会议在北京召开。 数据显示，我国新能源装机规模预计年底将超过 21 亿千瓦， 煤电发电量占比历史性降至 50% 以下 ，全社会每发 10 度电有 4 度是绿电。 其中，光伏今年已成为装机第一大电源，预计年底装机达 13.8 亿千瓦，风电装机达 7.3 亿千瓦，风光装机占比接近 50%。 2026 年，我国能源自给率保持较高水平，油、气、煤、电全面发力。数据显示，我国能源生产总量达到 52 亿吨标准煤，能源家底更加殷实。 油气增储上产坚实有力。全年国内原油产量稳定在 2.18 亿吨，天然气产量超 2640 亿方。石油储",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "4e32d1ccdaa306a6",
+   "title": "中外专家共议具身智能落地“最后一公里”",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:21:06Z",
+   "summary": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "ee835052d8128454",
+   "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:17:35Z",
+   "summary": "Bloomberg’s Chris Palmeri joins Bloomberg This Weekend to discuss how the simultaneous releases of Avengers: Doomsday and Dune: Part Three could deliver a record box office weekend and help annual ticket sales surpass $10 billion for the first time since 2019. Speaking with hosts David Gura and Chri",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "c41a260372909d8d",
+   "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:12:29Z",
+   "summary": "习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "daf0b81d259ff487",
+   "title": "Anglo Ordered to Shut Chile Mine For 10 Days After New Spill",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:01:45Z",
+   "summary": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills that have contaminated drinking water in the capital Santiago.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "2060c908cbbe84c0",
+   "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "a012996f2d7f78d2",
+   "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "e6d959b1ae835dec",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "38918de659b28a16",
+   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "source": "The Verge",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in t",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "da21da8b32a748aa",
+   "title": "Burnham Faces Questions Over Sweeping UK Reforms",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:50:36Z",
+   "summary": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing and devolve more powers to local governments. Speaking with hosts David Gura and Chri",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "2823a82694dd1a29",
+   "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:47:38Z",
+   "summary": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "4980d15ecb357811",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "Hacker News",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T13:39:22Z",
+   "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 144 # Comments: 109",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "6ed22424ad6b03f6",
+   "title": "基座模型时代，地平线筑起技术底座",
+   "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-19T13:33:00Z",
+   "summary": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。 但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？ 12月18日至19日，地平线在深圳举办“2026技术生",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "467ccb2a7583d9c0",
+   "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+   "url": "https://www.tmtpost.com/8246775.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T13:32:52Z",
+   "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "617b105302e20b63",
+   "title": "The Wastefulness of Tech",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "source": "Hacker News",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T13:30:02Z",
+   "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 247 # Comments: 168",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "feac65aa7088a062",
+   "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:28:53Z",
+   "summary": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family and the upcoming state murder trial. Speaking with hosts David Gura and Christina ",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "835c9ec0ed8c9fc0",
+   "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:28:11Z",
+   "summary": "中新网北京12月19日电 (钟余)耕地是粮食生产的根基。中华全国供销合作总社农业生产资料与棉麻局副局长、中国农业生产资料流通协会秘书长程晓霖日前在会上表示，近年来，我国耕地质量保护取得明显成效，但也要清醒看到，耕地资源“紧平衡”格局没有根本改变。要破局，需要科技支撑和协同创新。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "78438e0c412fc338",
+   "title": "打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行",
+   "url": "https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T13:28:02Z",
+   "summary": "点击查看原文>",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "9aaee0d97583a2bb",
+   "title": "广西柳州打工业旅游“特色牌”赋能文旅融合发展",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:23:28Z",
+   "summary": "中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "146c98eb1850e047",
+   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:10:02Z",
+   "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "5e8776471e28ad07",
+   "title": "Can Trump Sustain His Embrace of Xi?",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:03:07Z",
+   "summary": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies. Former Canadian Foreign Minister Chrystia Freeland and Centerview Partners Senior Counselor Richard Haass argue that questions over Ukraine, China, tariffs and defense are i",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "e35bcef4325f9e76",
+   "title": "一纸法案焊死了美国汽车产业创新的门",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:01:07Z",
+   "summary": "给中国汽车加了高额关税，也缓解不了美国的焦虑。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "5bb7ffc060845cb8",
+   "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:00:01Z",
+   "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "c88bc980dd469e6e",
+   "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T13:00:01Z",
+   "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "628588c4c4ef8887",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T13:00:00Z",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "701d8666357fa037",
+   "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
+   "url": "https://www.tmtpost.com/8246746.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T12:56:41Z",
+   "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "1c2ed7a8175015ef",
+   "title": "一名女性在冬天会进入类冬眠状态",
+   "url": "https://www.solidot.org/story?sid=86210",
+   "source": "Solidot",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T12:42:47Z",
+   "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "c4b78ee558742b4b",
+   "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751760.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T12:34:43Z",
+   "summary": "中新网宜宾12月19日电 (张新)以“酒都宜宾·和美世界”为主题的2026中国国际名酒博览会19日在宜宾开幕。本届博览会开幕式集中释放一批行业新成果，传递出中国白酒面向C端(消费者)、推动高质量发展的鲜明信号。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "514a9168862bc2c8",
+   "title": "湖北十堰水源地绿色农产品在北京展销",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751758.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T12:34:07Z",
+   "summary": "中新网北京12月19日电 (记者 陈杭)为期三天2026十堰水源地绿色农产品博览会在北京王府井大街举办。本次活动以“一泓清水送北京 农品好物出十堰”为主题，突出成果展示、产品展销、品牌推介、项目合作和产销对接，旨在充分展示京堰对口协作成果，加快建成首都绿色有机食品供应地。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "9f6a1b761cb337a3",
+   "title": "人工智能产业科协在杭州成立",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T12:30:09Z",
+   "summary": "中新网杭州12月19日电(鲍梦妮)12月19日，全国首个产业科协——人工智能产业科协在杭州成立。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "5351fd5b2721e720",
+   "title": "第二届辽宁“九九消费季”启动 活动覆盖数九寒天全周期",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751740.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T12:25:49Z",
+   "summary": "中新网沈阳12月19日电 (记者 韩宏)第二届辽宁“九九消费季”活动19日在沈阳启动。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "63fd4f17ae0c2ad9",
+   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T12:00:01Z",
+   "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "44d2045cb32ce9f2",
+   "title": "广东制造业优化升级：“老树”如何迸发新芽？",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T11:40:08Z",
+   "summary": "中新网广州12月19日电 (记者 程景伟)近年来，外界谈及广东制造，常常聚焦新能源、人工智能、机器人等风头正劲的新兴赛道。但读懂广东产业全貌，不能忽略传统制造业的分量。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "bc9e60bda5ad5379",
+   "title": "China pulls first screenings of ‘Dune: Part Three’",
+   "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T11:39:02Z",
+   "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "0becf32ff395add3",
+   "title": "海南自贸港封关一年：封关展新程 开放向未来",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T11:37:30Z",
+   "summary": "2025年12月18日，一艘装载着17.9万吨石化原辅料的船舶泊入国投洋浦油储码头30万吨级原油泊位(无人机照片)。自2025年12月18日起，海南自由贸易港正式启动全岛封关。新华社记者 郭程 摄 2026年12月18日",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "0227d855c1fa3910",
+   "title": "办好普惠民生实事 江西南昌打造“幸福之城”",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751717.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T11:23:47Z",
+   "summary": "中新网南昌12月19日电 (记者 吴鹏泉)南昌“打造六城 向新而行”系列主题新闻发布会“幸福之城”专场19日举行。记者从会上了解到，江西南昌将做优做均公共服务、织密织牢保障体系、扎实推进乡村振兴、筑牢守牢安全底线、用心用情办好实事，着力打造“幸福之城”。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "900bb89439ed52b8",
+   "title": "湖南长沙县、长沙经开区赴深圳招引先进制造项目",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751718.shtml",
+   "source": "中新网财经",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T11:14:20Z",
+   "summary": "中新网长沙12月19日电 (唐小晴 欧亚琦 吴俊贤 周汝洁)近日，以“湘约大湾区·链动新未来”为主题的长沙县、长沙经开区2026年大湾区(深圳)招商推介大会在深圳举行。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
   {
    "id": "a7e70000a67538ba",
    "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
@@ -15,6 +752,39 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "9347278333f17f6b",
+   "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+   "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T11:00:00Z",
+   "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "98020ec902937c80",
+   "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T10:57:43Z",
+   "summary": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "d8a1fd3591e25920",
+   "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+   "url": "https://www.tmtpost.com/8246373.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T10:09:39Z",
+   "summary": "这条路没有捷径，却走得扎实、走得长远。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "0bbf2f090669ef13",
    "title": "利用智能手机传感器构建可靠的远程信息处理管道",
    "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article",
@@ -24,6 +794,270 @@
    "published": "2026-12-19T10:00:00Z",
    "summary": "点击查看原文>",
    "fetched_at": "2026-12-19T04:28:01Z"
+  },
+  {
+   "id": "060a70256f1dae32",
+   "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T09:53:24Z",
+   "summary": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activities in the neighboring country.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "7264d29dbc42562e",
+   "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
+   "url": "https://www.tmtpost.com/8246462.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T09:51:52Z",
+   "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "d1b53ebf792c443a",
+   "title": "在欧洲，亚马逊开始学习拼多多",
+   "url": "https://www.tmtpost.com/8246313.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T09:45:55Z",
+   "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "35385bd32ef04f4f",
+   "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+   "url": "https://www.tmtpost.com/8245322.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T09:23:08Z",
+   "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "81283bdbe0604f5e",
+   "title": "社保基金明年可投，REITs接得住多少长钱？",
+   "url": "https://www.tmtpost.com/8246457.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T09:20:15Z",
+   "summary": "沪市REITs市值近1700亿元，流通盘仅占五成",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "52cf363d5b58a6ce",
+   "title": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+   "url": "https://www.tmtpost.com/8246526.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T09:20:12Z",
+   "summary": "程序员最后一道防线，Anthropic也准备拆了",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "e154e5c1d888e14b",
+   "title": "具身公司的城墙会被大模型“冲垮”吗？",
+   "url": "https://www.tmtpost.com/8246190.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T09:20:11Z",
+   "summary": "具身智能提前开始“大逃杀”？",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "c17f8d4651a9f1a8",
+   "title": "CPB代言人风波背后的增长焦虑",
+   "url": "https://www.tmtpost.com/8246236.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T08:12:20Z",
+   "summary": "一次发言，三方受损，CPB怎么了？",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "09bf2a6605f58dc1",
+   "title": "一座“藏在背面”的县城，撑起国内1/3的零食产能",
+   "url": "https://www.tmtpost.com/8246306.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T08:12:18Z",
+   "summary": "对临颍县而言，长久处在产业的“背面”，是一种幸福的烦恼。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "1dfcfc69a6951967",
+   "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "source": "Hacker News",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T08:04:59Z",
+   "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "ed6f4959c44932a3",
+   "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T08:00:00Z",
+   "summary": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "5d4adbbf7bee04ce",
+   "title": "人形机器人跑一场马拉松，能改进技术上千项",
+   "url": "https://www.tmtpost.com/8246636.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T07:55:38Z",
+   "summary": "人形机器人跑一场马拉松，能改进技术上千项",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "221094745e8ac7bf",
+   "title": "霍家是懂传播学的",
+   "url": "https://www.tmtpost.com/8246423.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T07:44:50Z",
+   "summary": "钱能让一个名字被看见，却未必能让公众永远记住。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "fa20d6c43a2f701c",
+   "title": "没有验证，AI 的猜想永远只是猜想",
+   "url": "https://www.tmtpost.com/8246464.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T07:44:48Z",
+   "summary": "验证才是让Ai飞起来的那道关",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "0ac5bf93cc993ae7",
+   "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T07:40:51Z",
+   "summary": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest monthly growth in the second half of the year, according to the National Energy Administration.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "3a38249fb7a378af",
+   "title": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+   "url": "https://www.tmtpost.com/8246516.html",
+   "source": "钛媒体",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-19T07:25:07Z",
+   "summary": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "77525df5ec22423b",
+   "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+   "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-19T06:45:00Z",
+   "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "64c74f6d1c05fc56",
+   "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+   "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-19T06:37:00Z",
+   "summary": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。 继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。 舱驾同芯开启“中央计算”时代，地平",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "0e5308be2cc44b7d",
+   "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
+   "source": "Bloomberg Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T06:17:45Z",
+   "summary": "China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid concerns over its liquidity.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "4385865ddb047c68",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T06:00:01Z",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "45fae64d34567231",
+   "title": "Santa Claude is coming to town. No more checking it twice",
+   "url": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T05:00:41Z",
+   "summary": "The end of having to fill in online forms is AI’s greatest gift to us",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "13d54a5c7664ed56",
+   "title": "Be a Buffett of ideas",
+   "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T05:00:30Z",
+   "summary": "Contempt for novelty is even more important in intellectual life than in investment",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "bcc4beff89471256",
+   "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+   "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T05:00:30Z",
+   "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "68fbdc21238d0d66",
+   "title": "The big cultural quiz of 2026",
+   "url": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-19T05:00:20Z",
+   "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
+   "fetched_at": "2026-12-19T16:42:50Z"
   },
   {
    "id": "d48a558b60fe36e8",
@@ -620,6 +1654,17 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "3946dec56fcd04ca",
+   "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "source": "CNBC Markets",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-18T23:14:06Z",
+   "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "2fe628f83eba969f",
    "title": "ChatGPT’s Skydive voice control is now on Windows",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -783,6 +1828,17 @@
    "published": "2026-12-18T21:31:00Z",
    "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open dat",
    "fetched_at": "2026-12-19T04:28:01Z"
+  },
+  {
+   "id": "cf9bcbae3ad2cbb0",
+   "title": "How cyber hackers stole Australia’s Christmas",
+   "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+   "source": "FT",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-18T21:00:09Z",
+   "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+   "fetched_at": "2026-12-19T16:42:50Z"
   },
   {
    "id": "a9046309e32d2ff1",
@@ -1258,6 +2314,138 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "7d8e6263ba28bd39",
+   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "source": "CNBC Economy",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-17T13:22:18Z",
+   "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "ac968c903ccd3145",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-17T01:02:01Z",
+   "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "67b002383a05ea9a",
+   "title": "re2-pyodide v1.1.20261208",
+   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-17T00:42:42Z",
+   "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on ",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "3bf7f4bcfffbb288",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source": "OpenAI News",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "2521eacaea280db2",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "Hugging Face Blog",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "824bc9422260b81c",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face Blog",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-17T00:00:00Z",
+   "summary": "",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "4355db63ce5c03c4",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-16T23:54:15Z",
+   "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configur",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "5955826445c228b2",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "source": "CNBC Economy",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-16T23:48:39Z",
+   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "a4d92262a4cbccc5",
+   "title": "xkcd 3338: Internet Friends",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-16T22:17:40Z",
+   "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "cb86db1b37f8ef41",
+   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "source": "CNBC Economy",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-16T18:35:10Z",
+   "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "801df1e09ccd23ee",
+   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+   "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+   "source": "CNBC Economy",
+   "category": "finance",
+   "category_name": "金融财经",
+   "published": "2026-12-16T17:57:28Z",
+   "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
+   "id": "43c0f01b1d2e1843",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "source": "GitHub Blog",
+   "category": "tech",
+   "category_name": "计算机科学与技术",
+   "published": "2026-12-16T17:31:44Z",
+   "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "6d1aade10c4ed9f3",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -1300,6 +2488,17 @@
    "published": "2026-12-16T13:00:00Z",
    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
    "fetched_at": "2026-12-19T04:28:01Z"
+  },
+  {
+   "id": "cd975e5eab189b12",
+   "title": "Building Least-Privilege AI Agents: Scoped Tool Permissions in Python",
+   "url": "https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-16T13:00:00Z",
+   "summary": "You need Python 3.",
+   "fetched_at": "2026-12-19T16:42:50Z"
   },
   {
    "id": "19e31c1d63ba9b9d",
@@ -1445,6 +2644,17 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "680ff3a25521c3c8",
+   "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
+   "url": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-15T13:00:00Z",
+   "summary": "Table 1 is the reading order for every outcome the monitor can produce, including the ones that aren't drift.",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "2897132784fbcef2",
    "title": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -1500,6 +2710,17 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "b4dc51338df7e9cc",
+   "title": "Multi-Model Serving, Routing, and Adapters",
+   "url": "https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-14T23:07:03Z",
+   "summary": "Overview This post is divided into six parts; they are: • What a Route Selects • A vLLM Router • Choosing Routes from Measurements • Cascades and Fallbacks • LoRA Memory and Batching • Loading, Placement, and Expert Routing What a Route Selects A route identifies a model checkpoint , an optional ada",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "d84290cc0bf08ee6",
    "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
@@ -1509,6 +2730,17 @@
    "published": "2026-12-14T18:07:49Z",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
    "fetched_at": "2026-12-19T04:28:01Z"
+  },
+  {
+   "id": "9f0481f443c27427",
+   "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
+   "url": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-14T13:00:00Z",
+   "summary": "In this article, you will learn seven practical context engineering techniques that help keep AI agents predictable and reliable, each paired with a short Python...",
+   "fetched_at": "2026-12-19T16:42:50Z"
   },
   {
    "id": "80eb9607f7562d43",
@@ -1566,6 +2798,17 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "b0082acd6f1ded0a",
+   "title": "Parallelism for Inference",
+   "url": "https://machinelearningmastery.com/parallelism-for-inference/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-10T23:07:02Z",
+   "summary": "Overview This post is divided into six parts; they are: • Choosing a Parallel Dimension • Tensor Parallel Linear Layers • Pipeline Parallelism • Communication Costs • Context Parallelism and Attention State • Expert Parallelism Choosing a Parallel Dimension Data parallelism places a full model repli",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "8c1be17c4ba06f76",
    "title": "Update on the May 2026 GitHub security incident",
    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -1619,6 +2862,17 @@
    "published": "2026-12-10T16:00:00Z",
    "summary": "A barn in a grass field",
    "fetched_at": "2026-12-19T04:28:01Z"
+  },
+  {
+   "id": "1a1cd4a45d41b6e9",
+   "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
+   "url": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-10T12:00:00Z",
+   "summary": "Natural language processing had its inflection point when large language models demonstrated that a single model, trained broadly, could outperform task-specific models with little to no fine-tuning.",
+   "fetched_at": "2026-12-19T16:42:50Z"
   },
   {
    "id": "2a964702e794a8be",
@@ -1709,6 +2963,17 @@
    "fetched_at": "2026-12-19T04:28:01Z"
   },
   {
+   "id": "c3f6ff237ffe3887",
+   "title": "5 Fine-Tuning Mistakes That Waste Your GPU Budget",
+   "url": "https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-09T11:00:28Z",
+   "summary": "In this article, you will learn about five common fine-tuning mistakes that waste GPU time and budget, and how to spot and avoid each one...",
+   "fetched_at": "2026-12-19T16:42:50Z"
+  },
+  {
    "id": "76cc91978765c4ba",
    "title": "Secure your repository in two minutes with gh secure",
    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
@@ -1718,6 +2983,17 @@
    "published": "2026-12-08T20:06:26Z",
    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
    "fetched_at": "2026-12-19T04:28:01Z"
+  },
+  {
+   "id": "85761d7500a047e3",
+   "title": "Disaggregated Prefill and Decode",
+   "url": "https://machinelearningmastery.com/disaggregated-prefill-and-decode/",
+   "source": "Machine Learning Mastery",
+   "category": "ai",
+   "category_name": "人工智能",
+   "published": "2026-12-08T17:07:00Z",
+   "summary": "Overview This post is divided into five parts; they are: • Request and KV State Flow • A Two-Stage Queue Simulation • The KV Transfer Break-Even Point • Placement, Failures, and Measurement • An Experimental vLLM Example Request and KV State Flow In a colocated engine, one worker handles both phases",
+   "fetched_at": "2026-12-19T16:42:50Z"
   },
   {
    "id": "2f9ccdae5d651ab7",
